@@ -1,0 +1,78 @@
+.book-card {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.book-card:hover {
+    transform: translateY(-4px);
+}
+
+.book-cover {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.book-cover.placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eee;
+    color: #666;
+    font-size: 14px;
+}
+
+.book-title {
+    font-size: 16px;
+    margin: 6px 0;
+    font-weight: 600;
+}
+
+.book-author {
+    font-size: 14px;
+    color: #555;
+    margin: 2px 0;
+}
+
+.book-year {
+    font-size: 13px;
+    color: #777;
+    margin: 2px 0 8px;
+}
+
+.favorite-btn {
+    margin-top: 8px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: opacity 0.15s;
+}
+
+.favorite-btn.save {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.favorite-btn.remove {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.favorite-btn:hover {
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .book-cover {
+        height: 180px;
+    }
+}
