@@ -1,12 +1,21 @@
-# React + Vite
+**Book Finder** is a React web application that allows users to search for books using the **Open Library API**.  
+This app is designed for **Alex**, a college student, who wants an easy and intuitive way to find books, filter by author/year, and save favorites.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+## 🎯 Features
+- **Search Books:** Enter any keyword to fetch books from Open Library API.
+- **Filter Results:** Filter books by **author** or **publication year**.
+- **Favorites:** Save favorite books locally using **localStorage**.
+- **Responsive Design:** Works on desktop, tablet, and mobile devices.
+- **Clean UI:** Styled with **plain CSS**, no external libraries like Tailwind.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🛠 Technologies Used
+- **React** – Frontend library for building UI components.
+- **Fetch API** – To fetch data from Open Library.
+- **LocalStorage** – To persist favorite books.
+- **CSS & Media Queries** – For styling and responsiveness.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
